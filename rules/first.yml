@@ -1,0 +1,6 @@
+detection:
+  selection:
+    EventID: 4688
+      commandLine|contains: '-Encodecommands'
+condition: selection
+
